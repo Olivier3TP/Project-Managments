@@ -1,2 +1,2 @@
 # Project-Managments
-projekt na koniec semestru
+tu dodamy wszystkie npm i importy 
